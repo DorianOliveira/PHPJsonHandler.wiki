@@ -9,7 +9,7 @@ use JsonHandler\JsonHandler;
 //Your code
 
 $jsonHandler = new JsonHandler();
-$jsonHandler -> CreateFromListObject($your-object-array);
+$jsonHandler -> CreateFromListObject($yourObjectArray);
 $jsonHandler -> PrintJson();
 ```
 Take a look in the complete reference!
