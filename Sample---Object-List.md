@@ -1,17 +1,8 @@
-# PHP Json Handler
+# PHP Json Handler - Object List
 
-## How to Use
-
+## Basic Usage
 ```php
-require_once 'your-folder/JsonHandler.php';
-use JsonHandler\JsonHandler;
-```
-## Creating JSON from a object list
-
-```php
-
 /*Sample Class*/
-
 class A
 {
 	private $id;
@@ -53,29 +44,16 @@ $b1 -> setId(3);
 $b1 -> setName('Valerya');
 $b1 -> birthday = '2/1/1980';
 
-
+//Adding the objects into array
 $ListObjects[] = $a1;
 $ListObjects[] = $a2;
 
+//Creating JSON from list.
 $jsonHandler = new JsonHandler();
 $jsonHandler -> CreateFromListObject($ListObjects);
 $jsonHandler -> PrintJson();
-```
 
-## Creating JSON from a single object
-```php
-$jsonHandler = new JsonHandler();
-$jsonHandler -> CreateFromObject($a1);
-$jsonHandler -> PrintJson();
-```
+//If i correctly copy and paste the code from my tests, the result will be:
 
-## Creating JSON from a single Array
-
-```php
-
-$array = array('Chips', 'Potato', 'Apple', 'Bacon');
-
-$jsonHandler = new JsonHandler();
-$jsonHandler -> CreateFromArray($array);
-$jsonHandler -> PrintJson();
+{"result":[{"id":"1","name":"Paul","birthday":"03\/01\/1991","description":"Test description"},{"id":"2","name":"Aaron Paul","birthday":"03\/01\/1901","description":"Teste description 2"},{"gender":"Male","schooling":null,"birthday":"2\/1\/1980","description":null,"id":3,"name":"Valerya"}],"length":3}
 ```
