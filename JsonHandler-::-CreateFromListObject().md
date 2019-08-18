@@ -27,7 +27,16 @@ $a1 -> setName('Paul');
 $a1 -> birthday = '03/01/1991';
 $a1 -> description = 'Test description';
 
+$a2 = new A();
+$a2 -> setId('2');
+$a2 -> setName('Aaron Paul');
+$a2 -> birthday = '03/01/1901';
+$a2 -> description = 'Teste description 2';
+
+$ListObjects[] = $a1;
+$ListObjects[] = $a2;
+
 $jsonHandler = new JsonHandler();
-$jsonHandler -> CreateFromObject($a1);
+$jsonHandler -> CreateFromListObject($ListObjects);
 $jsonHandler -> PrintJson();
 ```
