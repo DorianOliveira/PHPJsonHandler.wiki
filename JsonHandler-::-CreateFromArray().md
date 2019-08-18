@@ -1,6 +1,4 @@
-## JsonHandler :: CreateFromArray()
-
-*params*: $array, $key
+*params: $array, $key*
 
 Create the JSON from a simple array.*
 
