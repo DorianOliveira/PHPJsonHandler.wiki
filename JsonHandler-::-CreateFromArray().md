@@ -1,6 +1,6 @@
 *params: $array, $key*
 
-Create the JSON from a simple array.*
+Create the JSON from a simple array.
 
 *params details*
 * **array**: The array
