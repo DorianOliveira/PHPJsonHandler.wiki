@@ -1,27 +1,10 @@
-#PHP Json Handler Reference
+## CreateFromObject()
+*params: $obj, $fields, $key, $optionsMethods, $includeObjectVars*
 
-## METHODS
+Create the JSON from a single object.
 
-### CreateFromArray($array, $key)
-*Create the JSON from a simple array.*
+*params details*
 
-*params*
-- **array**: The array
-- **key**: Main key from JSON
-
-*returns*: null
-
-*Sample code*
-```php
-$array = array('Chips', 'Potato', 'Apple', 'Bacon');
-
-$jsonHandler = new JsonHandler();
-$jsonHandler -> CreateFromArray($array);
-$jsonHandler -> PrintJson();
-```
-
-CreateFromObject($obj, $fields, $key, $optionsMethods, $includeObjectVars)
-*params*
 * **Obj**: The object to convert into JSON
 * **fields**: The list of fields to add in the final JSON. *If empty, all properties will be used*
   * *default value*: empty array
@@ -33,7 +16,8 @@ CreateFromObject($obj, $fields, $key, $optionsMethods, $includeObjectVars)
 * **includeObjectVars** - If true, the object vars (object keys dynamically created) will be added in the JSON too.
   * default value*: false
 
-Create the JSON from a single object.
+*Returns*: Nothing
+
 
 ```php
 
