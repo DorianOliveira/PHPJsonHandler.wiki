@@ -1,4 +1,3 @@
-## CreateFromObject()
 *params: $obj, $fields, $key, $optionsMethods, $includeObjectVars*
 
 Create the JSON from a single object.
