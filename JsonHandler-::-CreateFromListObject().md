@@ -1,4 +1,3 @@
-## JsonHandler :: CreateFromListObject()
 *params: $list_item, $fields, $key, $optionsMethods, $includeObjectVars*
 
 Create the JSON from a single object.
