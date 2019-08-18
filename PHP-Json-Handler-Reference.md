@@ -2,13 +2,14 @@
 
 ## METHODS
 
-### JsonHandler :: CreateFromArray($array, $key = 'result')
-*@param array* - The array
+### CreateFromArray($array, $key)
+*Create the JSON from a simple array.*
 
-*@param key* - The root key from JSON
-*returns* NULL
+*params*
+- **array**: The array
+- **key**: Main key from JSON
 
-Create the JSON from a simple array.
+*returns*: null
 
 *Sample code*
 ```php
@@ -19,16 +20,18 @@ $jsonHandler -> CreateFromArray($array);
 $jsonHandler -> PrintJson();
 ```
 
-### JsonHandler :: CreateFromObject($obj, $fields=array(), $key = 'result', $optionsMethods = array(), $includeObjectVars = false)
-*@param obj* - The object
+CreateFromObject($obj, $fields, $key, $optionsMethods, $includeObjectVars)
+*params*
+* **Obj**: The object to convert into JSON
+* **fields**: The list of fields to add in the final JSON. *If empty, all properties will be used*
+  * *default value*: empty array
 
-*@param fields* - The list of fields to add in the final JSON. *If empty, all properties will be used*
-
-*@param key* - The main key from JSON
-
-**@param optionsMethods - Not working yet. **
-
-*@param includeObjectVars* - If true, the object vars (object keys dynamically created) will be added in the JSON too.
+* **key**: The main key from JSON
+  * *default value*: 'result'
+* **optionsMethods**: NOT WORKING
+  * default value*: empty array
+* **includeObjectVars** - If true, the object vars (object keys dynamically created) will be added in the JSON too.
+  * default value*: false
 
 Create the JSON from a single object.
 
